@@ -1,0 +1,5 @@
+{
+  "model": "tfidf_logreg",
+  "test_accuracy": 0.9453571428571429,
+  "test_macro_f1": 0.945541757030856
+}

@@ -1,0 +1,110 @@
+{
+  "model": "textcnn_pytorch",
+  "params": 4433159,
+  "train_seconds": 72,
+  "best_val_acc": 0.9264285714285714,
+  "test_accuracy": 0.9214285714285714,
+  "test_macro_f1": 0.9217587463655726,
+  "n_train": 22400,
+  "n_val": 2800,
+  "n_test": 2800,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0064350363186427,
+      "val_acc": 0.8642857142857143
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4630767059326172,
+      "val_acc": 0.8982142857142857
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2781014789108719,
+      "val_acc": 0.9107142857142857
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.16871735500437873,
+      "val_acc": 0.9264285714285714
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.10287632549713766,
+      "val_acc": 0.9192857142857143
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0781390687637031,
+      "val_acc": 0.9246428571428571
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.05226250508035134,
+      "val_acc": 0.9264285714285714
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0478596651157464,
+      "val_acc": 0.9253571428571429
+    }
+  ],
+  "report": {
+    "sports": {
+      "precision": 0.9947916666666666,
+      "recall": 0.955,
+      "f1-score": 0.9744897959183674,
+      "support": 400.0
+    },
+    "politics": {
+      "precision": 0.9431524547803618,
+      "recall": 0.9125,
+      "f1-score": 0.9275730622617535,
+      "support": 400.0
+    },
+    "economy": {
+      "precision": 0.9325,
+      "recall": 0.9325,
+      "f1-score": 0.9325,
+      "support": 400.0
+    },
+    "health": {
+      "precision": 0.9475,
+      "recall": 0.9475,
+      "f1-score": 0.9475,
+      "support": 400.0
+    },
+    "technology": {
+      "precision": 0.8635294117647059,
+      "recall": 0.9175,
+      "f1-score": 0.8896969696969697,
+      "support": 400.0
+    },
+    "culture": {
+      "precision": 0.8902743142144638,
+      "recall": 0.8925,
+      "f1-score": 0.8913857677902621,
+      "support": 400.0
+    },
+    "religion": {
+      "precision": 0.8858560794044665,
+      "recall": 0.8925,
+      "f1-score": 0.8891656288916563,
+      "support": 400.0
+    },
+    "accuracy": 0.9214285714285714,
+    "macro avg": {
+      "precision": 0.9225148466900949,
+      "recall": 0.9214285714285714,
+      "f1-score": 0.9217587463655726,
+      "support": 2800.0
+    },
+    "weighted avg": {
+      "precision": 0.922514846690095,
+      "recall": 0.9214285714285714,
+      "f1-score": 0.9217587463655726,
+      "support": 2800.0
+    }
+  }
+}
